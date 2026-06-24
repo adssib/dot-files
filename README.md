@@ -1,9 +1,10 @@
 # dotfiles
 
-My dotfiles — one folder per tool under `dotfiles/`, symlinked into `~`.
+My dotfiles — one folder per tool, symlinked into `~`.
 
 ## What's inside
-- **tmux** → [`dotfiles/tmux`](dotfiles/tmux) — terminal multiplexer config + plugins
+- **tmux** → [`tmux`](tmux) — terminal multiplexer config + plugins
+- **fastfetch** → [`fastfetch`](fastfetch) — system-info screen (needs a Nerd Font)
 
 ## Install
 Clone, then run the script — it symlinks everything into `~` and backs up anything it would
@@ -17,5 +18,5 @@ cd ~/git-repos/dot-files
 Because the configs are **symlinked**, a later `git pull` updates them in place — no copying.
 (For tmux, hit `prefix + r` to reload after pulling.)
 
-To add a tool: drop its config under `dotfiles/<tool>/` and add a line to the `links` array in
+To add a tool: drop its config under `<tool>/` and add a line to the `links` array in
 [`install.sh`](install.sh).

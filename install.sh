@@ -9,7 +9,8 @@ DOTFILES_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
 # What to link:  "<path in repo>::<path in home>"
 links=(
-  "dotfiles/tmux/.tmux.conf::$HOME/.tmux.conf"
+  "tmux/.tmux.conf::$HOME/.tmux.conf"
+  "fastfetch/config.jsonc::$HOME/.config/fastfetch/config.jsonc"
 )
 
 backup_dir="$HOME/.dotfiles-backup/$(date +%Y%m%d-%H%M%S)"
